@@ -8,7 +8,7 @@ The MVP should provide manual exchange control using a Command Line Interface (C
 
 General Structure:
  + [ ] Tickers cached in redis
- + [ ] Balances stored in sql db
+ + [ ] Balances stored in sql db and redis
  + [ ] Configuration stored in sql db
  + [ ] commands sent via redis message channel
  + [ ] Responses read from redis or db (i.e. cached)
