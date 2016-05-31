@@ -1,6 +1,4 @@
-# Overview
-
-Trade-manager will communicate with cryptocurrency exchange APIs, and provide a stable and uniform interface for exchange users to manage their trading activities.
+![Trade Manager overview](http://i.imgur.com/lvAclOw.jpg)
 
 ### HTTP API Clients
 
