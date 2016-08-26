@@ -6,15 +6,15 @@ Trade-manager will communicate with cryptocurrency exchange APIs, and provide a 
 
 Each exchange provides an HTTP API, where REST-like requests can be made. Thankfully, our team has already completed the bulk of this work in the [bitcoin_exchanges](https://github.com/deginner/bitcoin_exchanges) library. This library includes an [interface](https://github.com/deginner/bitcoin_exchanges/blob/master/bitcoin_exchanges/exchange_util.py) that the exchanges need to conform to, which defines the output requirements. The commands to implement are:
 
- + [ ] cancel order
- + [ ] cancel orders
- + [ ] create order
- + [ ] get balance
- + [ ] get open orders
+ + [x] cancel order
+ + [x] cancel orders
+ + [x] create order
+ + [x] get balance
+ + [x] get open orders
  + [ ] get orderbook
- + [ ] get ticker
- + [ ] get transaction history
- + [ ] get deposit address
+ + [x] get ticker
+ + [x] get transaction history
+ + [x] get deposit address
 
 ##### Redis Command Interface
 
