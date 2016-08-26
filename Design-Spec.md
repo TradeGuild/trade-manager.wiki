@@ -18,8 +18,8 @@ To reduce HTTP requests and provide a uniform interface for querying live data l
 
 Data to cache:
 
- + [ ] Tickers for each exchange and market
- + [ ] Balances
+ + [x] Tickers for each exchange and market
+ + [x] Balances
 
 ##### Configuration
 
@@ -28,4 +28,4 @@ To allow configuration remotely and without restarting the services, config valu
  + [ ] Migrate bitcoin_exchanges configuration data to SQL table
  + [ ] Read configuration from SQL table
  + [ ] No hard-coded currency codes (move to DB)
- + [ ] Use SQL DB for nonces instead of mongo (BTC-E)
+ + [x] Use SQL DB for nonces instead of mongo (BTC-E)
