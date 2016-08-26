@@ -2,9 +2,9 @@ This project is intended to replace the outdated [bitcoin_exchanges](https://git
 
 ![Trade Manager Overview](http://i.imgur.com/MjiVpns.jpg)
 
- + [ ] Create and manage orders
- + [ ] Get and cache public market data like orderbooks and tickers
- + [ ] Get and cache private data like balances and trade history
+ + [x] Create and manage orders
+ + [x] Get and cache public market data like orderbooks and tickers
+ + [x] Get and cache private data like balances and trade history
  + [ ] Make all commands and data available via CLI, API, and web app
 
 The Exchange Manager services will provide dedicated and organized communication with exchanges. Redis and SQL caches will optimize performance of the exchange managers, as well as allow stable configuration and commands by a variety of interfaces.
