@@ -11,36 +11,36 @@ The best place to start learning about trade-manager is to read the [Requirement
 The MVP should provide manual exchange control using a Command Line Interface (CLI). The same commands should be available as are available in the [bitcoin_exchanges.exchange_util interface](https://github.com/deginner/bitcoin_exchanges/blob/master/bitcoin_exchanges/exchange_util.py).
 
 General Structure:
- + [ ] Tickers cached in redis
- + [ ] Balances stored in sql db and redis
- + [ ] Configuration stored in sql db
- + [ ] commands sent via redis message channel
- + [ ] Responses read from redis or db (i.e. cached)
+ + [x] Tickers cached in redis
+ + [x] Balances stored in sql db
+ + [x] Configuration stored in sql db and/or redis
+ + [x] commands sent via redis message channel
+ + [x] Responses read from redis or db (i.e. cached)
 
 Commands:
- + [ ] cancel order
- + [ ] cancel orders
- + [ ] create order
- + [ ] get balance
- + [ ] get open orders
+ + [x] cancel order
+ + [x] cancel orders
+ + [x] create order
+ + [x] get balance
+ + [x] get open orders
  + [ ] get orderbook
- + [ ] get ticker
- + [ ] get transaction history
- + [ ] get deposit address
+ + [x] get ticker
+ + [x] get transaction history
+ + [x] get deposit address
 
 Required Exchanges:
- + [ ] Bitfinex
- + [ ] Kraken
- + [ ] Poloniex
+ + [x] Bitfinex
+ + [x] Kraken
+ + [x] Poloniex
 
 Required Interfaces:
- + [ ] CLI
+ + [x] CLI
 
 ### MVP Beta (v 0.1.x)
 
 In this phase, we will write the first "bot" users, which will send automated commands to the trade manager. Emphasis will be to test with more users and at higher volumes. Document and fix bus, then repeat.
 
- + [ ] Bot example
+ + [x] Bot example
  + [ ] Stress tests
 
 ### Service (v 0.2.x)
